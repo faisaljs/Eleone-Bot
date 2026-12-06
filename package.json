@@ -13,12 +13,12 @@
     "node": ">=20.0.0"
   },
   "dependencies": {
-    "@supabase/supabase-js": "^2.119.2",
+    "@supabase/supabase-js": "^2.120.0",
     "discord.js": "^14.28.1",
     "dotenv": "^16.4.7",
     "musicard": "^3.0.1",
     "shoukaku": "^4.1.0",
-    "ws": "^8.23.0"
+    "ws": "^8.23.1"
   },
   "devDependencies": {
     "prettier": "^3.10.1"
