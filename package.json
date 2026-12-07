@@ -21,6 +21,6 @@
     "ws": "^8.23.1"
   },
   "devDependencies": {
-    "prettier": "^3.10.1"
+    "prettier": "^3.10.2"
   }
 }
