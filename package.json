@@ -18,7 +18,7 @@
     "dotenv": "^16.4.7",
     "musicard": "^3.0.1",
     "shoukaku": "^4.1.0",
-    "ws": "^8.23.1"
+    "ws": "^8.23.2"
   },
   "devDependencies": {
     "prettier": "^3.10.2"
